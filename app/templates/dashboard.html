@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Havengoods — Dashboard{% endblock %}
+{% block content %}
+  <h2 class="section-title">Overview</h2>
+  <div class="stat-grid {{ 'stat-grid--3' if variant == 'missing_element' else '' }}">
+    {% for s in stats %}
+    <div class="stat-card" id="stat-{{ s.id }}">
+      <div class="stat-label">{{ s.label }}</div>
+      <div class="stat-value">{{ s.value }}</div>
+      <div class="stat-delta {{ 'up' if s.delta.startswith('+') else 'down' }}">{{ s.delta }} vs last month</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="chart-card">
+    <h3 class="section-title" style="font-size:16px;">Weekly orders</h3>
+    <div class="fake-chart">
+      {% for h in [38, 52, 44, 61, 58, 70, 49] %}
+      <div class="bar" style="height: {{ h }}%"></div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <h3 class="section-title" style="font-size:16px;">Recent activity</h3>
+  <ul class="activity-list">
+    {% for item in activity %}
+    <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

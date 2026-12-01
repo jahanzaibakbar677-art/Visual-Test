@@ -1,0 +1,19 @@
+{
+  "page_id": "login",
+  "viewport_id": "mobile",
+  "variant": "baseline",
+  "url": "http://127.0.0.1:5055/login?variant=baseline",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "elements": {
+    "dynamic_footer": {
+      "selector": "#dynamic-footer",
+      "x": 0,
+      "y": 558,
+      "width": 375,
+      "height": 62
+    }
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "run_id": "e2e_unchanged",
+  "started_at": "2026-11-26T22:39:46",
+  "finished_at": "2026-11-26T22:39:59",
+  "variant": "baseline",
+  "pages": [
+    "home",
+    "products",
+    "product_detail",
+    "login",
+    "dashboard"
+  ],
+  "viewports": [
+    "desktop",
+    "tablet",
+    "mobile"
+  ],
+  "threshold_percent": 0.1,
+  "ignore_regions": [
+    "dynamic_footer"
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "results": [
+    {
+      "page_id": "home",
+      "viewport_id": "desktop",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 1440,
+      "height": 900,
+      "total_pixels": 1296000,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 67680,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 840,
+          "width": 1440,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/desktop/home.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/desktop/home.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/home_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/home_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "products",
+      "viewport_id": "desktop",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 1440,
+      "height": 900,
+      "total_pixels": 1296000,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 67680,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 729,
+          "width": 1440,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/desktop/products.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/desktop/products.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/products_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/products_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "product_detail",
+      "viewport_id": "desktop",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 1440,
+      "height": 900,
+      "total_pixels": 1296000,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 67680,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 501,
+          "width": 1440,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/desktop/product_detail.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/desktop/product_detail.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/product_detail_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/product_detail_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "login",
+      "viewport_id": "desktop",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 1440,
+      "height": 900,
+      "total_pixels": 1296000,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 67680,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 571,
+          "width": 1440,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/desktop/login.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/desktop/login.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/login_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/login_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "dashboard",
+      "viewport_id": "desktop",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 1440,
+      "height": 911,
+      "total_pixels": 1311840,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 67680,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 864,
+          "width": 1440,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/desktop/dashboard.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/desktop/dashboard.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/dashboard_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/desktop/dashboard_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "home",
+      "viewport_id": "tablet",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 36096,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 840,
+          "width": 768,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/tablet/home.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/tablet/home.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/home_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/home_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "products",
+      "viewport_id": "tablet",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 36096,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 786,
+          "width": 768,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/tablet/products.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/tablet/products.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/products_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/products_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "product_detail",
+      "viewport_id": "tablet",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 36096,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 538.84375,
+          "width": 768,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/tablet/product_detail.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/tablet/product_detail.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/product_detail_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/product_detail_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "login",
+      "viewport_id": "tablet",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 36096,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 571,
+          "width": 768,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/tablet/login.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/tablet/login.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/login_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/login_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "dashboard",
+      "viewport_id": "tablet",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 36096,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 879,
+          "width": 768,
+          "height": 47
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/tablet/dashboard.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/tablet/dashboard.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/dashboard_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/tablet/dashboard_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "home",
+      "viewport_id": "mobile",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 375,
+      "height": 1401,
+      "total_pixels": 525375,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 23250,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 1339,
+          "width": 375,
+          "height": 62
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/mobile/home.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/mobile/home.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/home_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/home_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "products",
+      "viewport_id": "mobile",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 375,
+      "height": 2021,
+      "total_pixels": 757875,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 23250,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 1959,
+          "width": 375,
+          "height": 62
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/mobile/products.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/mobile/products.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/products_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/products_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "product_detail",
+      "viewport_id": "mobile",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 375,
+      "height": 812,
+      "total_pixels": 304500,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 23250,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 701.25,
+          "width": 375,
+          "height": 62
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/mobile/product_detail.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/mobile/product_detail.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/product_detail_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/product_detail_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "login",
+      "viewport_id": "mobile",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 375,
+      "height": 812,
+      "total_pixels": 304500,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 23250,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 558,
+          "width": 375,
+          "height": 62
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/mobile/login.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/mobile/login.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/login_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/login_side_by_side.png",
+      "error": null
+    },
+    {
+      "page_id": "dashboard",
+      "viewport_id": "mobile",
+      "passed": true,
+      "diff_percent": 0.0,
+      "threshold_percent": 0.1,
+      "width": 375,
+      "height": 1060,
+      "total_pixels": 397500,
+      "diff_pixel_count": 0,
+      "ignored_pixel_count": 23250,
+      "ignore_regions_applied": [
+        "dynamic_footer"
+      ],
+      "ignore_regions_detail": [
+        {
+          "name": "dynamic_footer",
+          "selector": "#dynamic-footer",
+          "x": 0,
+          "y": 998,
+          "width": 375,
+          "height": 62
+        }
+      ],
+      "baseline_path": "/mnt/attach/outputs/49_VisualTest/baselines/mobile/dashboard.png",
+      "current_path": "/mnt/attach/outputs/49_VisualTest/screenshots/e2e_unchanged/mobile/dashboard.png",
+      "diff_image_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/dashboard_diff.png",
+      "side_by_side_path": "/mnt/attach/outputs/49_VisualTest/reports/runs/e2e_unchanged/diffs/mobile/dashboard_side_by_side.png",
+      "error": null
+    }
+  ]
+}

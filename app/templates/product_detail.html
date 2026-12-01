@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Havengoods — {{ product.name }}{% endblock %}
+{% block content %}
+  <div class="product-detail">
+    <div class="product-hero-media" style="background: {{ product.color }}"></div>
+    <div>
+      <h1>{{ product.name }}</h1>
+      <p class="product-price">${{ "%.2f"|format(product.price) }}</p>
+      <p class="product-desc">
+        A considered addition to the {{ product.category|lower }} shelf — simple
+        materials, a quiet palette, and built to be used daily rather than
+        admired from a distance.
+      </p>
+      <button class="btn btn-primary">Add to cart</button>
+    </div>
+  </div>
+{% endblock %}

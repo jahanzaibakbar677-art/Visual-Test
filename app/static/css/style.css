@@ -1,0 +1,189 @@
+:root {
+  --color-primary: #3b7dd8;
+  --color-primary-variant: #2a5ea8;
+  --color-accent: #f2b134;
+  --color-text: #1f2430;
+  --color-muted: #6b7280;
+  --color-bg: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-border: #e4e7ec;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+a { color: inherit; text-decoration: none; }
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.brand .dot { color: var(--color-primary); }
+
+.nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--color-muted); }
+.nav-links a:hover { color: var(--color-text); }
+
+.page-container { max-width: 1120px; margin: 0 auto; padding: 48px 40px 24px; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-variant));
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 64px 48px;
+  margin-bottom: 40px;
+}
+.hero.hero--color-variant {
+  background: linear-gradient(135deg, var(--color-accent), #c97b12);
+}
+.hero h1 { font-size: 36px; margin: 0 0 12px; max-width: 520px; }
+.hero p { font-size: 16px; opacity: 0.9; max-width: 460px; margin: 0 0 24px; }
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+.btn-light { background: #fff; color: var(--color-primary-variant); }
+.btn-primary { background: var(--color-primary); color: #fff; }
+
+/* Grids / cards */
+.section-title { font-size: 20px; margin: 0 0 20px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.card-media { height: 120px; }
+.card-body { padding: 16px; }
+.card-title { font-weight: 600; font-size: 15px; margin: 0 0 4px; }
+.card-sub { color: var(--color-muted); font-size: 13px; margin: 0 0 10px; }
+.card-price { font-weight: 700; font-size: 15px; }
+
+.layout-shift .card-grid { margin-top: 64px; }
+
+/* Products page */
+.products-layout { display: grid; grid-template-columns: 220px 1fr; gap: 32px; }
+.filters { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 20px; height: fit-content; }
+.filters h3 { font-size: 14px; margin: 0 0 12px; }
+.filters ul { list-style: none; padding: 0; margin: 0; font-size: 14px; color: var(--color-muted); display: flex; flex-direction: column; gap: 8px; }
+
+/* Product detail */
+.product-detail { display: grid; grid-template-columns: 420px 1fr; gap: 40px; }
+.product-hero-media { height: 320px; border-radius: var(--radius); }
+.product-price { font-size: 24px; font-weight: 700; margin: 8px 0 16px; }
+.product-desc { color: var(--color-muted); line-height: 1.6; margin-bottom: 24px; }
+
+/* Login */
+.auth-wrap { display: flex; justify-content: center; padding: 40px 0; }
+.auth-card {
+  width: 360px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px;
+}
+.auth-card.layout-shift-variant { margin-top: 90px; }
+.auth-card h2 { margin: 0 0 20px; font-size: 20px; }
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: 13px; color: var(--color-muted); margin-bottom: 6px; }
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 14px;
+}
+.auth-card .btn { width: 100%; margin-top: 8px; }
+
+/* Dashboard */
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }
+.stat-grid.stat-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.stat-label { font-size: 13px; color: var(--color-muted); margin-bottom: 8px; }
+.stat-value { font-size: 24px; font-weight: 700; }
+.stat-delta { font-size: 12px; margin-top: 6px; }
+.stat-delta.up { color: #1a8a5f; }
+.stat-delta.down { color: #c0392b; }
+
+.chart-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 32px;
+}
+.fake-chart { display: flex; align-items: flex-end; gap: 10px; height: 120px; }
+.fake-chart .bar { flex: 1; background: var(--color-primary); border-radius: 4px 4px 0 0; }
+
+.activity-list { list-style: none; padding: 0; margin: 0; }
+.activity-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+  color: var(--color-text);
+}
+.activity-list li:last-child { border-bottom: none; }
+
+/* Dynamic footer — deliberately always-changing content used by the
+   ignore-region tests. Keep its id stable: visualtest's config looks
+   it up by #dynamic-footer. */
+#dynamic-footer {
+  margin-top: 48px;
+  padding: 16px 40px;
+  background: #11131a;
+  color: #9aa3b2;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Small viewports (phones): collapse multi-column layouts and tighten
+   padding so no element forces horizontal overflow — a full-page
+   screenshot should be exactly as wide as the viewport that requested
+   it, never wider. */
+@media (max-width: 480px) {
+  .site-header { flex-wrap: wrap; gap: 10px; padding: 14px 16px; }
+  .nav-links { gap: 14px; flex-wrap: wrap; }
+  .page-container { padding: 24px 16px 16px; }
+  .hero { padding: 36px 24px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .layout-shift .card-grid { margin-top: 32px; }
+  .products-layout { grid-template-columns: 1fr; }
+  .product-detail { grid-template-columns: 1fr; }
+  .product-hero-media { height: 200px; }
+  .stat-grid, .stat-grid.stat-grid--3 { grid-template-columns: repeat(2, 1fr); }
+  #dynamic-footer { flex-direction: column; gap: 4px; padding: 14px 16px; }
+  .auth-card { width: 100%; }
+}

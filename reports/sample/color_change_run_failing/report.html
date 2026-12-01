@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VisualTest Report — e2e_color_change</title>
+<style>
+  :root {
+    --pass: #1a8a5f; --fail: #c0392b; --error: #b07d0e;
+    --bg: #f5f6f8; --surface: #ffffff; --border: #e3e6ea; --text: #1f2430; --muted: #6b7280;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+  header.top { background: var(--surface); border-bottom: 1px solid var(--border); padding: 28px 40px; }
+  header.top h1 { margin: 0 0 6px; font-size: 22px; }
+  header.top p { margin: 0; color: var(--muted); font-size: 13px; }
+  .summary-bar { display: flex; gap: 16px; padding: 24px 40px; flex-wrap: wrap; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 22px; min-width: 130px; }
+  .stat .n { font-size: 26px; font-weight: 700; }
+  .stat .l { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .stat.pass .n { color: var(--pass); }
+  .stat.fail .n { color: var(--fail); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 20px; padding: 0 40px 48px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--pass); border-radius: 10px; padding: 18px 22px; }
+  .card.fail { border-left-color: var(--fail); }
+  .card.error { border-left-color: var(--error); }
+  .card header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .card h3 { margin: 0; font-size: 15px; }
+  .viewport-tag { font-size: 11px; color: var(--muted); font-weight: 400; margin-left: 8px; border: 1px solid var(--border); border-radius: 6px; padding: 1px 7px; }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; letter-spacing: .03em; }
+  .badge-pass { background: #e5f5ee; color: var(--pass); }
+  .badge-fail { background: #fbe9e7; color: var(--fail); }
+  .badge-error { background: #fdf3df; color: var(--error); }
+  .metric { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .muted.small { font-size: 12px; margin: 0 0 10px; }
+  img.side-by-side { max-width: 100%; border: 1px solid var(--border); border-radius: 6px; }
+  img.thumb { max-width: 320px; border: 1px solid var(--border); border-radius: 6px; }
+  code { background: #eef0f3; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <header class="top">
+    <h1>VisualTest Report</h1>
+    <p>Run <code>e2e_color_change</code> &middot; variant <code>color_change</code>
+       &middot; 2026-11-26T22:40:07 &rarr; 2026-11-26T22:40:09</p>
+  </header>
+  <section class="summary-bar">
+    <div class="stat"><div class="n">1</div><div class="l">Checks run</div></div>
+    <div class="stat pass"><div class="n">0</div><div class="l">Passed</div></div>
+    <div class="stat fail"><div class="n">1</div><div class="l">Failed</div></div>
+    <div class="stat"><div class="n">0%</div><div class="l">Pass rate</div></div>
+    <div class="stat"><div class="n">0.10%</div><div class="l">Diff threshold</div></div>
+  </section>
+  <section class="grid">
+    
+    <article class="card fail ">
+      <header>
+        <h3>home <span class="viewport-tag">desktop</span></h3>
+        <span class="badge badge-fail">FAIL</span>
+      </header>
+      <p class="metric">Diff: <strong>27.109%</strong> (threshold 0.10%)
+         &middot; 332,984 / 1,296,000 px</p>
+      <p class="muted small">Ignored regions: dynamic_footer (67,680 px excluded)</p>
+      <img class="side-by-side" src="diffs/desktop/home_side_by_side.png" alt="baseline vs current vs diff for home (desktop)">
+    </article>
+    
+  </section>
+</body>
+</html>

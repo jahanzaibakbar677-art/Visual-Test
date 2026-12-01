@@ -1,0 +1,8 @@
+flask>=3.0
+playwright>=1.40
+pytest>=7.4
+pillow>=10.0
+numpy>=1.26
+click>=8.1
+ruff>=0.4
+openpyxl>=3.1

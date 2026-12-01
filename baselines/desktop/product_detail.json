@@ -1,0 +1,19 @@
+{
+  "page_id": "product_detail",
+  "viewport_id": "desktop",
+  "variant": "baseline",
+  "url": "http://127.0.0.1:5055/products/1?variant=baseline",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "elements": {
+    "dynamic_footer": {
+      "selector": "#dynamic-footer",
+      "x": 0,
+      "y": 501,
+      "width": 1440,
+      "height": 47
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}VisualTest Demo Store{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="{{ 'layout-shift' if variant == 'layout_shift' else '' }}">
+  <header class="site-header">
+    <div class="brand"><span class="dot">●</span> Haven<span class="dot">goods</span></div>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/products">Products</a>
+      <a href="/login">Login</a>
+      <a href="/dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer id="dynamic-footer">
+    <span>Server time: {{ server_time }}</span>
+    <span>{{ visitor_count }} visitors online &middot; &copy; {{ year }} Havengoods</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+line-length = 110
+target-version = "py311"
+
+[lint]
+# Core, high-signal rule set: pyflakes, pycodestyle, and import sorting.
+# Deliberately not pulling in opinionated plugin rule families that don't
+# add value for a small, focused framework + demo app like this one.
+select = ["E", "F", "I", "W"]
+ignore = []
+
+[lint.isort]
+known-first-party = ["app", "visualtest", "tests"]
+
+[lint.per-file-ignores]
+# report.py embeds a CSS stylesheet as a Python string; wrapping those
+# lines to 110 chars would only hurt readability of the CSS itself.
+"visualtest/report.py" = ["E501"]

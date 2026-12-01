@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Havengoods — Products{% endblock %}
+{% block content %}
+  <h2 class="section-title">All products</h2>
+  <div class="products-layout">
+    <aside class="filters">
+      <h3>Category</h3>
+      <ul>
+        <li>Home</li>
+        <li>Bags</li>
+        <li>Kitchen</li>
+        <li>Electronics</li>
+      </ul>
+    </aside>
+    <div class="card-grid" id="product-grid">
+      {% for p in products %}
+      <a class="card" href="/products/{{ p.id }}">
+        <div class="card-media" style="background: {{ p.color }}"></div>
+        <div class="card-body">
+          <p class="card-title">{{ p.name }}</p>
+          <p class="card-sub">{{ p.category }}</p>
+          <p class="card-price">${{ "%.2f"|format(p.price) }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+{% endblock %}

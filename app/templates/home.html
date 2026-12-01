@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Havengoods — Home{% endblock %}
+{% block content %}
+  <section class="hero {{ 'hero--color-variant' if variant == 'color_change' else '' }}">
+    <h1 id="hero-heading">{{ hero_heading }}</h1>
+    <p>Small-batch home goods, picked for people who keep things a while.</p>
+    <a class="btn btn-light" href="/products">Shop the collection</a>
+  </section>
+
+  <h2 class="section-title">Featured this week</h2>
+  <div class="card-grid">
+    {% for p in featured %}
+    <div class="card">
+      <div class="card-media" style="background: {{ p.color }}"></div>
+      <div class="card-body">
+        <p class="card-title">{{ p.name }}</p>
+        <p class="card-sub">{{ p.category }}</p>
+        <p class="card-price">${{ "%.2f"|format(p.price) }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+{% endblock %}

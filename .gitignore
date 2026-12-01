@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Playwright browser binaries are machine-installed, not committed.
+ms-playwright/
+
+# Generated screenshots and run reports are reproducible from a run;
+# only the approved baselines and the sample report are committed.
+screenshots/*
+!screenshots/.gitkeep
+reports/runs/*
+!reports/sample/
+.DS_Store
